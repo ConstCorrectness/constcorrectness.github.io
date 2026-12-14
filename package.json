@@ -29,7 +29,7 @@
     "rehype-katex": "^7.0.1",
     "remark-gfm": "^4.0.1",
     "remark-math": "^6.0.0",
-    "shelveshot-widget": "^0.1.0",
+    "shelveshot-widget": "^0.1.1",
     "three": "^0.182.0"
   },
   "devDependencies": {
