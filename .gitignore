@@ -2,6 +2,8 @@
 node_modules/
 dist/
 build/
+# ...but not the ShelveShot web widget's Unity WebGL output, whose folder is called Build/.
+!public/shelveshot/widget/*/Build/
 dist-ssr/
 *.local
 npm-debug.log*

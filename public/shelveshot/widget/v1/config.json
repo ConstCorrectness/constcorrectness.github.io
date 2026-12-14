@@ -1,0 +1,12 @@
+{
+  "landing": "https://constcorrectness.github.io/shelveshot/",
+  "android": {
+    "live": false,
+    "package": "com.constcorrectness.shelveshot"
+  },
+  "ios": {
+    "live": false,
+    "appId": "6836988866",
+    "providerToken": ""
+  }
+}
