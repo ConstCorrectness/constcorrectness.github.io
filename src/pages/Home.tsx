@@ -16,6 +16,7 @@ import { ModelViewer } from '../components/ModelViewer.js';
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 import { Link } from 'react-router-dom';
 import { notes, type Note } from '../data/notes.js';
+import { ShelveShotWidget } from 'shelveshot-widget/react';
 
 const Home: React.FC = () => {
   const theme = useTheme();
@@ -155,6 +156,43 @@ const Home: React.FC = () => {
           ))}
         </Grid>
       </Container>
+
+      {/* ShelveShot Section */}
+      <Box sx={{ borderTop: '1px solid', borderColor: 'divider', py: 10 }}>
+        <Container maxWidth="lg">
+          <Grid container spacing={6} alignItems="center">
+            <Grid size={{ xs: 12, md: 7 }}>
+              <Typography variant="overline" color="primary" sx={{ letterSpacing: 3, fontWeight: 700 }}>
+                NOW BUILDING
+              </Typography>
+              <Typography variant="h3" sx={{ fontWeight: 800, mb: 2 }}>ShelveShot</Typography>
+              <Typography variant="h6" color="text.secondary" sx={{ mb: 3, lineHeight: 1.7, fontWeight: 400 }}>
+                A physics game about throwing books onto moving shelves. Land each one in its slot, spine out, or knock
+                the overdue ones off and leave the rare editions standing. Made in Unity for Android and iPhone; the
+                shelf here is the real game, compiled to WebGL.
+              </Typography>
+              <Button
+                variant="outlined"
+                size="large"
+                endIcon={<ArrowForwardIcon />}
+                component="a"
+                href="/shelveshot/"
+                sx={{ px: 4, py: 1.5, borderRadius: 2 }}
+              >
+                About the game
+              </Button>
+            </Grid>
+            <Grid size={{ xs: 12, md: 5 }} sx={{ display: 'flex', justifyContent: 'center' }}>
+              <ShelveShotWidget
+                mode="precision"
+                level={1}
+                campaign="constcorrectness-home"
+                style={{ width: '100%', maxWidth: 340 }}
+              />
+            </Grid>
+          </Grid>
+        </Container>
+      </Box>
 
       {/* About Section */}
       <Box sx={{ bgcolor: 'action.hover', py: 12 }}>
