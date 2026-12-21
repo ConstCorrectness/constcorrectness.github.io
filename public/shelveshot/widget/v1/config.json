@@ -1,7 +1,7 @@
 {
   "landing": "https://constcorrectness.github.io/shelveshot/",
   "android": {
-    "live": false,
+    "live": true,
     "package": "com.constcorrectness.shelveshot"
   },
   "ios": {
